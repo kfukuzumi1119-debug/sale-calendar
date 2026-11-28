@@ -82,6 +82,15 @@ function downloadIcs(s) {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 
+// 熱さ（5段階の炎）
+const FLAME = '<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M6 0C7 4 11 6 11 10.5A5 5 0 0 1 1 10.5C1 8 2.5 6.5 3.5 5.5 3.5 7.5 4.5 8.5 5.5 8.5 4.5 5.5 5 2.5 6 0z"/></svg>';
+function heatHTML(h, big) {
+  if (!h) return "";
+  let f = "";
+  for (let i = 1; i <= 5; i++) f += `<i class="${i <= h ? "on" : ""}">${FLAME}</i>`;
+  return `<span class="heat${big ? " heat-big" : ""}" role="img" aria-label="熱さ 5段階中 ${h}"><span class="heat-l">熱さ</span>${f}</span>`;
+}
+
 function shopTag(s, name) { return `<span class="shop" data-s="${esc(s)}">${esc(name || SHOP_NAME[s] || s)}</span>`; }
 
 // 開催中・これからの状態
@@ -113,6 +122,7 @@ function tile(s, st) {
     ${shopTag(s.shop, s.shopName)}
     <span class="tile-title">${esc(s.title)}</span>
     ${s.off ? `<span class="off">${esc(s.off)}</span>` : ""}
+    ${heatHTML(s.heat)}
     <span class="tile-count">${countHTML(st)}</span>
     <span class="tile-when">${when}${pred ? "（見込み）" : ""}</span>
     ${pred ? `<span class="tile-pnote">日程は未発表。${esc(s.announce || "過去の開催からの見込みです")}</span>` : ""}
@@ -133,6 +143,7 @@ function card(s, st) {
     </div>
     <div class="sale-main">
       <h3>${esc(s.title)}${s.off ? `<span class="off off-h">${esc(s.off)}</span>` : ""}${pred ? '<span class="yoso">予想</span>' : ""}</h3>
+      ${s.heat ? `<p class="heat-row">${heatHTML(s.heat)}<span>${esc(s.heatWhy || "")}</span></p>` : ""}
       ${s.dateNote ? `<p class="sale-note">${esc(s.dateNote)}</p>` : ""}
       <p class="sale-sum">${esc(s.summary)}</p>
       ${s.entry ? `<p class="sale-entry">エントリー：<b>${esc(s.entry)}</b></p>` : ""}
@@ -196,6 +207,24 @@ function timeline(sales, now) {
   el.innerHTML = h;
 }
 
+function hotHTML(items) {
+  const [top, ...rest] = items;
+  const s = top.s, st = top.st;
+  const when = st.k === "now" ? (st.days <= 0 ? "今日まで" : `開催中・残り${st.days}日（${fmtDate(s.e)} ${fmtTime(s.e)} まで）`) : `${fmtDate(s.s)} ${fmtTime(s.s)} から${s.status === "predicted" ? "（予想）" : ""}`;
+  let h = `<a class="hot-top" href="#${esc(s.id)}">
+    <span class="hot-crown">いま一番</span>
+    ${shopTag(s.shop, s.shopName)}
+    <span class="hot-title">${esc(s.title)}</span>
+    ${s.off ? `<span class="off">${esc(s.off)}</span>` : ""}
+    ${heatHTML(s.heat, true)}
+    <span class="hot-why">${esc(s.heatWhy || "")}</span>
+    <span class="hot-when">${esc(when)}</span>
+  </a>`;
+  const more = rest.slice(0, 4);
+  if (more.length) h += `<ol class="hot-more">${more.map((x, i) => `<li><a href="#${esc(x.s.id)}"><span class="rk">${i + 2}</span>${shopTag(x.s.shop, x.s.shopName)}<span class="hm-t">${esc(x.s.title)}</span><span class="hm-d">${x.st.k === "now" ? (x.st.days <= 0 ? "今日まで" : `残り${x.st.days}日`) : `${fmtDate(x.s.s)}から${x.s.status === "predicted" ? "（予想）" : ""}`}</span><span class="hm-w">${esc(x.s.heatWhy || "")}</span>${heatHTML(x.s.heat)}</a></li>`).join("")}</ol>`;
+  return h;
+}
+
 async function main() {
   const [sales, meta] = await Promise.all([
     fetch("data/sales.json", { cache: "no-cache" }).then(r => r.json()),
@@ -232,6 +261,10 @@ async function main() {
       ? soonItems.map(x => tile(x.s, x.st)).join("")
       : `<div class="empty">1か月以内に始まる予定のセールはまだ発表されていません。</div>`;
     timeline(list.filter(s => hit({ s }) && (state(s, now).k !== "ended" || now - s.e < 7 * DAY)), now);
+    // いちばん熱いセール（開催中＋2週間以内に始まるもの）
+    const hotItems = withSt.filter(x => x.s.heat && hit(x) && (x.st.k === "now" || (x.st.k === "soon" && x.st.days <= 14)))
+      .sort((a, b) => b.s.heat - a.s.heat || (a.st.k !== "now") - (b.st.k !== "now") || (a.st.k === "now" ? a.s.e - b.s.e : a.s.s - b.s.s));
+    document.getElementById("hot").innerHTML = hotItems.length ? hotHTML(hotItems) : `<div class="empty">この分類で、いま熱いセールはありません。</div>`;
     document.getElementById("list").innerHTML = withSt
       .filter(x => x.st.k !== "ended" && hit(x))
       .sort((a, b) => (a.s.cat !== "mall") - (b.s.cat !== "mall") || a.s.s - b.s.s)
@@ -245,6 +278,24 @@ async function main() {
     render();
   });
   render();
+  // ジャンル別の本命（分類の絞り込みとは別に、いつも全部出す）
+  document.getElementById("genres").innerHTML = (meta.genres || []).map(g => {
+    const cand = withSt.filter(x => x.st.k !== "ended" && (g.match || []).some(m => x.s.id.startsWith(m)))
+      .sort((a, b) => (a.st.k !== "now") - (b.st.k !== "now") || a.s.s - b.s.s);
+    let next = `<span class="g-next none">次の日程はまだ発表されていません</span>`;
+    if (cand.length) {
+      const { s, st } = cand[0];
+      const when = st.k === "now" ? (st.days <= 0 ? "開催中・今日まで" : `開催中・残り${st.days}日`) : `${fmtDate(s.s)}から${s.status === "predicted" ? "（予想）" : ""}`;
+      next = `<a class="g-next${st.k === "now" ? " live" : ""}" href="#${esc(s.id)}">${esc(when)}：${esc(s.title)}</a>`;
+    }
+    return `<article class="genre">
+      <h3>${esc(g.genre)}</h3>
+      <p class="g-pick">${shopTag(g.shop, g.shopName)}<b>${esc(g.pick)}</b></p>
+      <p class="g-why">${esc(g.why)}</p>
+      ${next}
+      ${g.sub ? `<p class="g-sub">対抗：${esc(g.sub)}</p>` : ""}
+    </article>`;
+  }).join("");
   document.getElementById("list").addEventListener("click", ev => {
     const b = ev.target.closest("button[data-ics]");
     if (!b) return;

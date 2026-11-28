@@ -25,5 +25,97 @@
       "days": "毎月3・13・23日",
       "note": "au PAY で払うとポイント上乗せ"
     }
+  ],
+  "genres": [
+    {
+      "genre": "家電・ガジェット",
+      "shop": "amazon",
+      "pick": "Amazon ブラックフライデー・プライムデー",
+      "why": "家電・パソコン周り・Amazon デバイス（Echo・Kindle・Fire TV）が1年でいちばん安くなりやすい。",
+      "sub": "楽天スーパーSALE（ポイント込みで逆転することも）",
+      "match": [
+        "amazon-blackfriday",
+        "amazon-primeday",
+        "amazon-prime"
+      ]
+    },
+    {
+      "genre": "日用品・まとめ買い",
+      "shop": "rakuten",
+      "pick": "楽天スーパーSALE・お買い物マラソン",
+      "why": "10ショップで買うとポイント最大10倍。洗剤・水・トイレットペーパーなどの買いだめに向く。",
+      "sub": "Amazon の定期おトク便（いつでも最大15%OFF）",
+      "match": [
+        "rakuten-supersale",
+        "rakuten-marathon",
+        "rakuten-blackfriday"
+      ]
+    },
+    {
+      "genre": "食品・お取り寄せ・ふるさと納税",
+      "shop": "rakuten",
+      "pick": "楽天スーパーSALE・楽天大感謝祭",
+      "why": "ふるさと納税も買いまわりの1店舗に数えられる。年末の大感謝祭は12月31日の締め切り前に重なる。",
+      "sub": "au PAY マーケットのポイント超超祭（海鮮が強い）",
+      "match": [
+        "rakuten-supersale",
+        "rakuten-daikanshasai",
+        "rakuten-marathon"
+      ]
+    },
+    {
+      "genre": "ファッション",
+      "shop": "other",
+      "shopName": "ZOZOTOWN",
+      "pick": "ZOZOTOWN ブラックフライデー・冬セール",
+      "why": "冬物の値下げはブラックフライデーと年末年始の冬セールが2大チャンス。",
+      "sub": "各ブランド公式のブラックフライデー",
+      "match": [
+        "zozotown"
+      ]
+    },
+    {
+      "genre": "コスメ・韓国コスメ",
+      "shop": "qoo10",
+      "pick": "Qoo10 メガ割（3・6・9・11月）",
+      "why": "全商品20%OFFクーポンが期間中くり返し配られる。韓国コスメは年4回のこの時期がいちばん安い。",
+      "sub": "楽天スーパーSALE（国内ブランドの半額品）",
+      "match": [
+        "qoo10-megawari"
+      ]
+    },
+    {
+      "genre": "おもちゃ・ベビー用品",
+      "shop": "other",
+      "shopName": "トイザらス・アカチャンホンポ",
+      "pick": "トイザらス・アカチャンホンポのブラックフライデー",
+      "why": "クリスマス前に、おもちゃ・ベビー用品が大きく値下げされる。",
+      "sub": "Amazon ブラックフライデー",
+      "match": [
+        "toysrus",
+        "akachan",
+        "amazon-blackfriday"
+      ]
+    },
+    {
+      "genre": "PayPay をよく使う人",
+      "shop": "yahoo",
+      "pick": "Yahoo!ショッピング 超PayPay祭・ブラックフライデー",
+      "why": "PayPay ポイントの上乗せが大きく、LYP プレミアム会員ならさらに増える。",
+      "sub": "毎週日曜日のポイントアップ",
+      "match": [
+        "yahoo-"
+      ]
+    },
+    {
+      "genre": "au・Ponta をよく使う人",
+      "shop": "aupay",
+      "pick": "au PAY マーケット ポイント超超祭",
+      "why": "三太郎の日（3・13・23日）と重なる日がいちばん還元が厚い。",
+      "sub": "毎月の三太郎の日",
+      "match": [
+        "aupay-"
+      ]
+    }
   ]
 }

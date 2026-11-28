@@ -285,3 +285,50 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 16px 40px; }
   .mast-issue small { display: block; margin-left: 0; }
   .band { font-size: 19px; }
 }
+
+/* 熱さ */
+.heat { display: inline-flex; align-items: center; gap: 1px; font-size: 12px; font-weight: 700; color: var(--sub); }
+.heat-l { margin-right: 4px; }
+.heat i { display: inline-block; width: 12px; height: 16px; }
+.heat svg { width: 100%; height: 100%; fill: #d9d4c4; display: block; }
+.heat i.on svg { fill: var(--red); }
+.heat-big i { width: 20px; height: 26px; }
+.heat-big .heat-l { font-size: 15px; color: var(--ink); }
+.heat-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0 0 8px; font-weight: 700; font-size: 14px; }
+
+/* いちばん熱いセール */
+.hot-top { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; text-decoration: none; color: inherit;
+  background: var(--yellow); border: 3px solid var(--line); padding: 16px 18px 18px; }
+.hot-top:hover { background: #fff07a; }
+.hot-crown { font-family: "Dela Gothic One", sans-serif; background: var(--red); color: #fff; font-size: 15px; padding: 2px 10px; transform: rotate(-2deg); }
+.hot-title { font-family: "Dela Gothic One", sans-serif; font-size: clamp(24px, 5vw, 34px); line-height: 1.25; }
+.hot-why { font-weight: 700; font-size: 16px; }
+.hot-when { font-weight: 700; color: var(--red); }
+.hot-more { list-style: none; margin: 0; padding: 0; border: 3px solid var(--line); border-top: 0; background: #fff; }
+.hot-more li + li { border-top: 1px solid var(--line); }
+.hot-more a { display: grid; grid-template-columns: 2em auto minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; padding: 10px 12px; text-decoration: none; color: inherit; }
+.hot-more a:hover { background: var(--pale); }
+.hot-more .rk { font-family: "Dela Gothic One", sans-serif; font-size: 22px; color: var(--red); grid-row: span 2; }
+.hm-t { font-weight: 700; }
+.hm-d { font-weight: 700; font-size: 13px; color: var(--red); white-space: nowrap; }
+.hm-w { grid-column: 2 / 4; font-size: 13px; color: var(--sub); }
+.hot-more .heat { justify-self: end; }
+@media (max-width: 560px) {
+  .hot-more a { grid-template-columns: 2em minmax(0, 1fr) auto; }
+  .hot-more .shop { grid-column: 2; justify-self: start; }
+  .hm-d { grid-column: 3; grid-row: 1; }
+  .hm-t, .hm-w { grid-column: 2 / 4; }
+  .hot-more .heat { grid-column: 2 / 4; justify-self: start; }
+}
+
+/* ジャンル別・本命 */
+.genres { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); border-top: 3px solid var(--line); border-left: 3px solid var(--line); }
+.genre { border-right: 3px solid var(--line); border-bottom: 3px solid var(--line); background: #fff; padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; }
+.genre h3 { margin: 0; font-family: "Dela Gothic One", sans-serif; font-weight: 400; font-size: 19px; border-bottom: 2px solid var(--ink); padding-bottom: 4px; }
+.g-pick { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.g-pick b { font-size: 16px; color: var(--red); }
+.g-why { margin: 0; font-size: 14px; }
+.g-next { font-weight: 700; font-size: 14px; background: var(--pale); padding: 4px 8px; color: var(--ink); text-decoration: none; border-left: 4px solid var(--ink); }
+.g-next.live { border-left-color: var(--red); color: var(--red); }
+.g-next.none { color: var(--sub); }
+.g-sub { margin: 0; font-size: 13px; color: var(--sub); }
