@@ -8,88 +8,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:aupay-holiday-2026-12@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261207T010000Z
-DTEND:20261212T010000Z
-SUMMARY:【セール】au PAY マーケット 超超ホリデーセール
- 　最大60%OFF商品あり
-DESCRIPTION:au PAY マーケット\n会員ランク制度と連動した年
- 末の大型セール。購入額や会員ランクに応じて還元が
- 増え、ストア別の値引きも並ぶ。\nエントリー：Pontaパ
- ス登録など条件あり\n★購入額に応じたPontaポイント還
- 元は3\,000円以上で1%、70\,000円以上で7%\n★ポイント還元
- は合計で最大31%（上限5\,000ポイント）\n公式：https://wowm
- a.jp/\nネット通販セール暦：https://sale.hibitool.com/#aupay-holi
- day-2026-12
-URL:https://wowma.jp/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:au PAY マーケット 超超ホリデーセール　最大60%O
- FF商品あり がまもなく始まります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aupay-holiday-2026-12-end@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261211T215900Z
-DTEND:20261211T222900Z
-SUMMARY:【まもなく終了】au PAY マーケット 超超ホリデー
- セール　最大60%OFF商品あり
-DESCRIPTION:12/12 9:59 に終わります。\nhttps://sale.hibitool.com/#au
- pay-holiday-2026-12
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:PT0M
-DESCRIPTION:au PAY マーケット 超超ホリデーセール　最大60%O
- FF商品あり はあと3時間で終わります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yahoo-chopaypay-2026-12@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261217T150000Z
-DTEND:20261220T170000Z
-SUMMARY:【セール】Yahoo!ショッピング 超PayPay祭　50%OFF以上
- の商品あり
-DESCRIPTION:Yahoo!ショッピング\n今年最後のビッグセール。
- 半額以上の値引き商品を含む1万点超が並び、購入額と
- 支払い方法でPayPayポイントが上乗せされる。\nエントリ
- ー：連携・本人確認などの条件あり\n★通常は最大21%還
- 元（購入額5\,000円以上で+4%、20\,000円以上で+7%、PayPayカ
- ード等払いで+5%など）\n★12/14 12:00配布の1\,500円OFFクー
- ポン（3万円以上で利用、先着）をチェック\n★PayPayア
- カウントとLINEの連携が必要\n公式：https://shopping.yahoo.co.
- jp/\nネット通販セール暦：https://sale.hibitool.com/#yahoo-chopay
- pay-2026-12
-URL:https://shopping.yahoo.co.jp/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:Yahoo!ショッピング 超PayPay祭　50%OFF以上の商品
- あり がまもなく始まります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yahoo-chopaypay-2026-12-end@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261220T135900Z
-DTEND:20261220T142900Z
-SUMMARY:【まもなく終了】Yahoo!ショッピング 超PayPay祭　50%
- OFF以上の商品あり
-DESCRIPTION:12/21 1:59 に終わります。\nhttps://sale.hibitool.com/#ya
- hoo-chopaypay-2026-12
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:PT0M
-DESCRIPTION:Yahoo!ショッピング 超PayPay祭　50%OFF以上の商品
- あり はあと3時間で終わります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:uniqlo-nenmatsusai-2026-12@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20261217T150000Z
 DTEND:20261231T150000Z
 SUMMARY:【セール】ユニクロ年末祭
@@ -109,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uniqlo-nenmatsusai-2026-12-end@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20261231T115900Z
 DTEND:20261231T122900Z
 SUMMARY:【まもなく終了】ユニクロ年末祭
@@ -122,49 +42,8 @@ DESCRIPTION:ユニクロ年末祭 はあと3時間で終わります
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rakuten-daikanshasai-2026-12@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261219T110000Z
-DTEND:20261223T170000Z
-SUMMARY:【セール】楽天大感謝祭　2時間限定で店内最大50%
- OFF
-DESCRIPTION:楽天市場\n年内最後の楽天の買いまわり。ショ
- ップ数に応じてポイントが最大10倍（SPU込みで最大47.5
- 倍）になる。\nエントリー：必要（12/17 10:00〜）\n★ポ
- イントは1ショップ1\,000円（税込）以上の購入が対象で
- 、買いまわりの上限は7\,000ポイント（期間限定）\n★初
- 日12/19 20時からの2時間は、店内全品が最大50%OFFになる
- クーポンが出るショップがある\n★ラクマで買うと+1倍
- （上限1\,500ポイント）\n公式：https://event.rakuten.co.jp/campa
- ign/thanks/\nネット通販セール暦：https://sale.hibitool.com/#raku
- ten-daikanshasai-2026-12
-URL:https://event.rakuten.co.jp/campaign/thanks/
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:楽天大感謝祭　2時間限定で店内最大50%OFF がま
- もなく始まります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rakuten-daikanshasai-2026-12-end@sale-calendar
-DTSTAMP:20261218T120524Z
-DTSTART:20261223T135900Z
-DTEND:20261223T142900Z
-SUMMARY:【まもなく終了】楽天大感謝祭　2時間限定で店内
- 最大50%OFF
-DESCRIPTION:12/24 1:59 に終わります。\nhttps://sale.hibitool.com/#ra
- kuten-daikanshasai-2026-12
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:PT0M
-DESCRIPTION:楽天大感謝祭　2時間限定で店内最大50%OFF はあ
- と3時間で終わります
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:zozotown-winter-2027-01@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20261231T150000Z
 DTEND:20270111T150000Z
 SUMMARY:【セール】ZOZOTOWN 冬セール（予想）
@@ -185,8 +64,32 @@ DESCRIPTION:ZOZOTOWN 冬セール（予想） がまもなく始まりま
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rakuten-shinshun-2027-01@sale-calendar
+DTSTAMP:20261225T121026Z
+DTSTART:20261231T150000Z
+DTEND:20270103T150000Z
+SUMMARY:【セール】楽天市場 新春ポイントアップ祭（初売
+ り）（予想）
+DESCRIPTION:楽天市場\n※日程は未発表。公式発表はまだ（
+ 楽天の初売り特集は1月頃公開予定）。昨年は1/1 0:00〜1/
+ 3 23:59で、最大43倍のポイントアップ祭だった\n年始の福
+ 袋や初売り商品に合わせて、ポイント還元が増える新
+ 春企画。元日はワンダフルデーとも重なる。\nエントリ
+ ー：例年は必要\n★1/1はワンダフルデー（全ショップで
+ ポイントアップ）。エントリーを忘れずに\n公式：https:
+ //event.rakuten.co.jp/newyear/\nネット通販セール暦：https://sale
+ .hibitool.com/#rakuten-shinshun-2027-01
+URL:https://event.rakuten.co.jp/newyear/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:楽天市場 新春ポイントアップ祭（初売り）（
+ 予想） がまもなく始まります
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aupay-shinshun-2027-01@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20270101T010000Z
 DTEND:20270108T150000Z
 SUMMARY:【セール】au PAY マーケット 新春ポイント超超祭
@@ -209,18 +112,58 @@ DESCRIPTION:au PAY マーケット 新春ポイント超超祭（予想）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:biccamera-hatsuuri-2027-01@sale-calendar
+DTSTAMP:20261225T121026Z
+DTSTART:20270101T010000Z
+DTEND:20270103T150000Z
+SUMMARY:【セール】ビックカメラ 新春お年玉特典・新春ま
+ とめ割
+DESCRIPTION:ビックカメラ.com\n元日から3日間、ポイント還
+ 元が基本の10%に上乗せされる。ビックカメラ.com でもお
+ 年玉特典の対象。\n★上乗せは、モバイルバッテリー・
+ 空気清浄機などが最大20%、イヤホン・ヘッドホンなど
+ が最大15%\n★エアコン・テレビなど家電には最大30\,000
+ ポイントなどの特典もある（対象条件は公式で確認）\n
+ 公式：https://www.biccamera.com/\nネット通販セール暦：https:/
+ /sale.hibitool.com/#biccamera-hatsuuri-2027-01
+URL:https://www.biccamera.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:ビックカメラ 新春お年玉特典・新春まとめ割 
+ がまもなく始まります
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:biccamera-hatsuuri-2027-01-end@sale-calendar
+DTSTAMP:20261225T121026Z
+DTSTART:20270103T115900Z
+DTEND:20270103T122900Z
+SUMMARY:【まもなく終了】ビックカメラ 新春お年玉特典・
+ 新春まとめ割
+DESCRIPTION:1/3 23:59 に終わります。\nhttps://sale.hibitool.com/#bic
+ camera-hatsuuri-2027-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:ビックカメラ 新春お年玉特典・新春まとめ割 
+ はあと3時間で終わります
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:amazon-hatsuuri-2027-01@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20270103T000000Z
 DTEND:20270107T150000Z
 SUMMARY:【セール】Amazon 初売り（予想）
-DESCRIPTION:Amazon\n※日程は未発表。昨年は1/3（土）9:00〜1/7
- （水）23:59の5日間。今年も1月上旬の開催が見込まれる\
- n年始恒例のセール。福袋や家電・日用品の値下げが並
- ぶ。\nエントリー：例年は必要\n★例年はエントリーの
- うえ対象期間に買い物するとポイントアップ\n公式：htt
- ps://www.amazon.co.jp/\nネット通販セール暦：https://sale.hibitoo
- l.com/#amazon-hatsuuri-2027-01
+DESCRIPTION:Amazon\n※日程は未発表。公式発表はまだ。2024〜
+ 2026年は1/3 9:00〜1/7 23:59の5日間で、発表は12/27ごろ。今
+ 年は1/3（日）〜1/7（木）が見込まれる\n年始恒例のセー
+ ル。福袋や家電・日用品の値下げが並ぶ。\nエントリー
+ ：例年は必要\n★例年はエントリーのうえ対象期間に買
+ い物するとポイントアップ\n公式：https://www.amazon.co.jp/\n
+ ネット通販セール暦：https://sale.hibitool.com/#amazon-hatsuuri-2
+ 027-01
 URL:https://www.amazon.co.jp/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -230,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rakuten-marathon-2027-01@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20270108T110000Z
 DTEND:20270114T170000Z
 SUMMARY:【セール】楽天お買い物マラソン（予想）
@@ -252,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:qoo10-megawari-2027-02@sale-calendar
-DTSTAMP:20261218T120524Z
+DTSTAMP:20261225T121026Z
 DTSTART:20270226T010000Z
 DTEND:20270310T150000Z
 SUMMARY:【セール】Qoo10 メガ割（予想）
@@ -269,6 +212,50 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
 DESCRIPTION:Qoo10 メガ割（予想） がまもなく始まります
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yahoo-chopaypay-2027-03@sale-calendar
+DTSTAMP:20261225T121026Z
+DTSTART:20270303T030000Z
+DTEND:20270322T150000Z
+SUMMARY:【セール】Yahoo!ショッピング 超PayPay祭（予想）
+DESCRIPTION:Yahoo!ショッピング\n※日程は未発表。公式発表
+ はまだ。昨年の春は3/3 12:00から3/22まで開催された。今
+ 年も3月上旬の開始が見込まれる（終了日は目安）\nPayPa
+ yポイントの上乗せが大きい春の恒例セール。新生活の
+ 買い物に向く。\nエントリー：例年は条件あり\n★例年
+ はPayPayアカウントとLINEの連携が必要\n公式：https://shoppi
+ ng.yahoo.co.jp/\nネット通販セール暦：https://sale.hibitool.com/#
+ yahoo-chopaypay-2027-03
+URL:https://shopping.yahoo.co.jp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:Yahoo!ショッピング 超PayPay祭（予想） がまもな
+ く始まります
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rakuten-supersale-2027-03@sale-calendar
+DTSTAMP:20261225T121026Z
+DTSTART:20270303T110000Z
+DTEND:20270309T170000Z
+SUMMARY:【セール】楽天スーパーSALE（予想）
+DESCRIPTION:楽天市場\n※日程は未発表。公式発表はまだ。
+ 昨年の3月は3/4（水）20:00〜3/11（水）01:59。年4回（3・6
+ ・9・12月）開催のため3月上旬が見込まれる\n年に4回の
+ 楽天最大級のセール。半額商品や買いまわりのポイン
+ トアップが並ぶ。\nエントリー：必要\n★例年は10ショ
+ ップの買いまわりでポイント最大10倍\n★エントリーし
+ てから買い物する\n公式：https://www.rakuten.co.jp/\nネット
+ 通販セール暦：https://sale.hibitool.com/#rakuten-supersale-2027-03
+URL:https://www.rakuten.co.jp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:楽天スーパーSALE（予想） がまもなく始まりま
+ す
 END:VALARM
 END:VEVENT
 END:VCALENDAR
